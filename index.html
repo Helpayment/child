@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Nursery Rhymes | 英文儿歌启蒙</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <h1>English Nursery Rhymes</h1>
+        <p class="subtitle">英文儿歌启蒙 · 0–3 岁</p>
+      </header>
+      <nav class="tabs" id="tabs" aria-label="分类"></nav>
+      <div class="stop-bar" id="stopBar" hidden>
+        <button type="button" class="btn-stop" id="btnStop">停止朗读</button>
+      </div>
+      <aside class="lyrics-panel" id="lyricsPanel" hidden aria-live="polite">
+        <h2 class="lyrics-title" id="lyricsTitle"></h2>
+        <div class="lyrics-text" id="lyricsText"></div>
+      </aside>
+      <main class="cards" id="cards"></main>
+    </div>
+    <audio id="bgm" loop preload="metadata" aria-hidden="true"></audio>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
